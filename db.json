@@ -1,0 +1,22 @@
+{
+  "devices": {
+    "farm1": {
+      "battery": "85",
+      "motor_status": "OFF",
+      "motor_command": "OFF",
+      "last_update": "2025-08-11T08:23:28.181Z"
+    },
+    "farm2": {
+      "battery": "75",
+      "motor_status": "OFF",
+      "motor_command": "OFF",
+      "last_update": "2025-08-03 07:40:00"
+    },
+    "farm3": {
+      "battery": "90",
+      "motor_status": "ON",
+      "motor_command": "ON",
+      "last_update": "2025-08-03 08:00:00"
+    }
+  }
+}
